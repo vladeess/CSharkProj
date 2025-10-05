@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schedules>
+  <Schedule Group="ИТИ-212">
+    <SubjectClass Subject="ООП" Hours="6">
+      <Class Type="Лекция" Day="Вторник" Time="9:00" Classroom="1-4" />
+    </SubjectClass>
+    <SubjectClass Subject="Теоретиская механика" Hours="12">
+      <Class Type="Лекция" Day="Среда" Time="9:00" Classroom="1-4" />
+    </SubjectClass>
+    <SubjectClass Subject="Математический анализ" Hours="5" />
+    <SubjectClass Subject="Философия" Hours="1" />
+  </Schedule>
+  <Schedule Group="ИТИ-213">
+    <SubjectClass Subject="ООП" Hours="3">
+      <Class Type="Лекция" Day="Вторник" Time="9:00" Classroom="1-4" />
+    </SubjectClass>
+  </Schedule>
+</Schedules>

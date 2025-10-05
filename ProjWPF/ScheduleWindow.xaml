@@ -1,0 +1,59 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProjWPF"
+        xmlns:DTO="clr-namespace:ProjBLL.DTO;assembly=ProjBLL" x:Class="ProjWPF.ScheduleWindow"
+        mc:Ignorable="d"
+        Title="Раписание занятий групп" Height="300" Width="400" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <!-- Таблица-разметка всего окна. -->
+    <Grid>
+
+        <!-- Определения строк. -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <!-- Строка 0. Меню окна. -->
+        <Menu Grid.Row="0" VerticalAlignment="Center">
+            <MenuItem Header="Файл">
+                <MenuItem Header="Закрыть" Click="Close_Click"></MenuItem>
+
+            </MenuItem>
+            <MenuItem x:Name="menuEdit"  Header="Редактирование">
+                <MenuItem Header="Добавить" Click="MenuAddClick"/>
+                <!-- <MenuItem Header="Изменить" Click="MenuEditClick"/> -->
+                <MenuItem Header="Удалить" Click="MenuDeleteClick"/>
+            </MenuItem>
+            <MenuItem Header="Предметы и часы" Click="ClassesClick"></MenuItem>
+        </Menu>
+
+        <!-- Строка 1. Строка поиска. -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right">
+            <TextBox x:Name="editFind" Width="100" Margin="5" VerticalContentAlignment="Center"/>
+            <Button Content="Найти" Click="ButtonFindClick" Margin="5" Padding="2,0,2,0"/>
+            <Button Content="Сбросить" Click="ButtonClearClick" Margin="5" Padding="2,0,2,0"/>
+        </StackPanel>
+        
+        <!-- Строка 2. Заголовки таблицы. -->
+        <StackPanel Orientation="Horizontal" Grid.Row="2">
+            <Label Width="120" HorizontalContentAlignment="Center" MouseDown="SortByGroup">Группа</Label>
+        </StackPanel>
+
+        <!-- Строка 3. Данные таблицы. -->
+        <ListBox ItemsSource="{Binding Items}" ScrollViewer.VerticalScrollBarVisibility="Visible" SelectedItem="{Binding SelectedSchedule}" Grid.Row="3">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock TextAlignment="Center" Width="120" Text="{Binding Path=Group}" />
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>

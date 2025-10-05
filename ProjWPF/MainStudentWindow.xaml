@@ -1,0 +1,31 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProjWPF"
+        xmlns:DTO="clr-namespace:ProjBLL.DTO;assembly=ProjBLL" x:Class="ProjWPF.MainStudentWindow"
+        mc:Ignorable="d"
+        Title="Кабинет студента: Расписание занятий" Height="450" Width="800" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Window.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="FontSize" Value="14" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="FontSize" Value="14" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Menu VerticalAlignment="Top" Height="20">
+            <MenuItem Header="Файл" Height="19"  HorizontalAlignment="Center">
+                <MenuItem Header="Профиль" Click="Profile_Click"></MenuItem>
+                <Separator/>
+                <MenuItem Header="Закрыть" Click="Close_Click"></MenuItem>
+            </MenuItem>
+            <MenuItem Header="Инструменты расписания" Height="19" HorizontalAlignment="Center">
+                <MenuItem Header="Моё расписание" HorizontalAlignment="Center" Click="MyClasses_Click"></MenuItem>
+                <MenuItem Header="Расписание по группам" HorizontalAlignment="Center" Click="Schedule_Click"></MenuItem>
+            </MenuItem>
+        </Menu>
+    </Grid>
+</Window>

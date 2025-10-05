@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Users>
+  <User Login="admin" Password="9bcdd63904801497d8534b9b4fb2c88837bd8596a5a657178219ada70084e29b" Salt="u3k6i6KQRcWGQOdtwtL7FSrWsb07+Wv2Utqh00rWMIaLGeyMVKDnkcdVZJinynJHfJ2lPwJpIRU9hu7yCzbRvQ==" Role="Администратор" Group="Администрация" Name="Админ" />
+  <User Login="vlad" Password="6ec21e4c81db0b4159d30bd2ba2819384d5f35fb29258590a3c1c2f35dc232f5" Salt="2UXi9xmQQFwzmrTAz+HWCTsWAosW2EiZcW6p8x1pMr281xR91v32V8PPhLMCXLB0y03WtXCUT3wJcZmIi0G3Eg==" Role="Студент" Group="ИТИ-215" Name="Влад" />
+</Users>

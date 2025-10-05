@@ -1,0 +1,53 @@
+﻿<Window x:Class="ProjWPF.UserAddWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProjWPF"
+        mc:Ignorable="d"
+        Title="Пользователь" Height="200" Width="400" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <!-- Таблица-разметка всего окна. -->
+    <Grid VerticalAlignment="Center">
+
+        <!-- Определения строк. -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <!-- Определения колонок. -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="90"/>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Колонка 0. Подписи полей ввода. -->
+        <Label Content="Логин:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Label Content="Пароль:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Label Content="Роль:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Label Content="Группа:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="20,0,0,0"/>
+        <Label Content="Имя:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="20,0,0,0"/>
+
+        <!-- Колонка 1. Поля ввода. -->
+        <TextBox x:Name="editLogin" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center"/>
+        <TextBox x:Name="editPassword" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center"/>
+        <ComboBox x:Name="editRole" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center">
+            <ComboBoxItem Content="Администратор"></ComboBoxItem>
+            <ComboBoxItem Content="Студент"></ComboBoxItem>
+        </ComboBox>
+
+        <ComboBox x:Name="groupComboBox"  Grid.Row="3" Grid.Column="1" VerticalAlignment="Center"/>
+        <TextBox x:Name="editName" Grid.Row="4" Grid.Column="1" VerticalAlignment="Center"/>
+        
+        <!-- Колонка 2. Кнопки. -->
+        <Button x:Name="butttonApply" Content="Добавить" Click="Button_Click" Grid.Column="2" Grid.Row="1" Padding="2" Margin="3" HorizontalAlignment="Center"/>
+        <Button Content="Отменить" Click="Close_Click" Grid.Column="2" Grid.Row="3" Padding="2" Margin="3" HorizontalAlignment="Center"/>
+
+    </Grid>
+</Window>
